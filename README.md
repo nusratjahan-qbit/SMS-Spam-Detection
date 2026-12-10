@@ -6,6 +6,10 @@ Built using Python, Scikit-learn, TF-IDF, Complement Naive Bayes, and Streamlit,
 
 **GitHub Repository:** [SMS-Spam-Detection](https://github.com/nusratjahan-qbit/SMS-Spam-Detection)
 
+**🚀 Live Application:** [Try SMS Spam Detector](https://sms-spam-detection-qbit.streamlit.app/)
+
+**💻 Source Code:** [View on GitHub](https://github.com/nusratjahan-qbit/SMS-Spam-Detection)
+
 ---
 
 ## 🚀 Project Overview
