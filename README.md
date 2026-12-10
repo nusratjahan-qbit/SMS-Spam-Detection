@@ -4,11 +4,11 @@ An end-to-end Machine Learning and Natural Language Processing (NLP) project tha
 
 Built using Python, Scikit-learn, TF-IDF, Complement Naive Bayes, and Streamlit, this project includes an interactive web application for analyzing SMS messages.
 
-**GitHub Repository:** [SMS-Spam-Detection](https://github.com/nusratjahan-qbit/SMS-Spam-Detection)
+**📂 GitHub Repository:** [View Complete Project](https://github.com/nusratjahan-qbit/SMS-Spam-Detection)
 
-**🚀 Live Application:** [Try SMS Spam Detector](https://sms-spam-detection-qbit.streamlit.app/)
+**🚀 Live Application:** [Launch SMS Spam Detector](https://sms-spam-detection-qbit.streamlit.app/)
 
-**💻 Source Code:** [View on GitHub](https://github.com/nusratjahan-qbit/SMS-Spam-Detection)
+**💻 Application Source Code:** [View app.py](https://github.com/nusratjahan-qbit/SMS-Spam-Detection/blob/main/app.py)
 
 ---
 
